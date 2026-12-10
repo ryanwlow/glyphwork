@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/order.txt
 
-Level 4/13: Order  [Lines]
+Level 4/16: Order  [Lines]
 Moves 0 · par 8
 
 Three kinds of glyph, three ways to trade places. Count what is out of order.

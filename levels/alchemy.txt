@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/alchemy.txt
 
-Level 7/13: Alchemy  [Lines]
+Level 7/16: Alchemy  [Lines]
 Moves 0 · par 9
 
 Two make one, and nothing unmakes. Some paths end where no rule can reach the goal. Undo is free.

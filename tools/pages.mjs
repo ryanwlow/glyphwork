@@ -55,6 +55,7 @@ function pages() {
         'Sealed rules: in the game a seal breaks the first time you use the rule.',
         'On paper, commit to a move with the rule first, then read its seal:',
         ...sealed.map((r) => `  ${r.id}  ${base}${lv.id}/${r.id}.txt`),
+        'If you can fetch only this page, the seals are also at its foot.',
       );
       for (const r of sealed) {
         out.set(`${lv.id}/${r.id}.txt`, [
@@ -74,6 +75,18 @@ function pages() {
       `All levels: ${base}index.txt`,
       '',
     );
+    if (sealed.length) {
+      // Agents that can fetch only one page still get the seals, below a break.
+      lines.push(
+        '-'.repeat(60),
+        'SPOILERS BELOW: the sealed rules, for readers who can fetch only',
+        'this page. Stop here until you have committed to a sealed move,',
+        'then read only that rule.',
+        ...Array(20).fill('.'),
+        ...sealed.map((r) => `  seal ${r.id}:  ${r.id}  ${ruleText(r)}`),
+        '',
+      );
+    }
     out.set(`${lv.id}.txt`, lines.join('\n'));
   });
   return out;

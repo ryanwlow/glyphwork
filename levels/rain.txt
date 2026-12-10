@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/rain.txt
 
-Level 8/13: Rain  [Planes]
+Level 8/16: Rain  [Planes]
 Moves 0 · par 6
 
 Patterns can be tall: ●/· is ● above an empty cell. What falls stays fallen. ■ is a glyph like any other, and nothing here moves it.

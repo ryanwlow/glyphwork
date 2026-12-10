@@ -1,0 +1,29 @@
+Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/crossing.txt
+
+Level 12/16: Crossing  [Planes]
+Moves 0 · par 12
+
+Now the white stones float. Nobody has to change column, but nobody can pass in one either.
+
+Grid            Goal
+   0 1 2 3         0 1 2 3
+ 0 ● ● · ·       0 ○ ○ · ·
+ 1 ○ ○ · ·       1 · · · ·
+ 2 · · · ·       2 ● ● · ·
+
+Rules
+  A  ●· → ·●
+  B  ·● → ●·
+  C  ●○· → ·●○
+  D  ·○● → ○●·
+  E  ●/· → ·/●
+  F  ·/○ → ○/·
+
+To answer, write your moves in order as a solution code:
+  crossing:A@r,c+B@r,c+...
+Each move must fit where you place it and change the grid. Par is the
+proven shortest solution.
+
+Check a code: https://ryanwlow.github.io/glyphwork/?replay=<code>, or node play.mjs "replay <code>"
+Next level: https://ryanwlow.github.io/glyphwork/levels/ferry.txt
+All levels: https://ryanwlow.github.io/glyphwork/levels/index.txt

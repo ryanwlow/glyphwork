@@ -39,7 +39,7 @@ expect(session.exec('replay drift:A@0,1').includes('stops at move 1'), 'replay a
 const blind = new Session({ levels, chapters });
 expect(blind.exec('share').startsWith('Solve Drift first'), 'share before solving');
 blind.exec('replay four-seals:A@0,0');
-expect(blind.look().includes('●○ → ??   (sealed)') && blind.index === 10, 'replay breaks no seals and lands on the level');
+expect(blind.look().includes('●○ → ??   (sealed)') && blind.index === levels.findIndex((l) => l.id === 'four-seals'), 'replay breaks no seals and lands on the level');
 levels.forEach((level) => {
   const { moves } = solve(level, 5_000_000);
   expect(blind.exec(`replay ${level.id}:${moves.join('+')}`).includes('at par'), `${level.id}: replay of the solver's line`);
