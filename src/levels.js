@@ -78,6 +78,33 @@ export const levels = [
     ],
   },
   {
+    id: 'ballast', chapter: 'planes', title: 'Ballast', par: 12,
+    note: 'Whatever is not held up sinks, but only when you let it. A white stone moves only when a black one pushes it.',
+    start: ['··○○', '●●··', '····'], goal: ['····', '····', '○●●○'],
+    rules: [
+      rule('A', '●·', '·●'), rule('B', '·●', '●·'), rule('C', '●○·', '·●○'),
+      rule('D', '·○●', '○●·'), rule('E', '●/·', '·/●'), rule('F', '○/·', '·/○'),
+    ],
+  },
+  {
+    id: 'crossing', chapter: 'planes', title: 'Crossing', par: 12,
+    note: 'Now the white stones float. Nobody has to change column, but nobody can pass in one either.',
+    start: ['●●··', '○○··', '····'], goal: ['○○··', '····', '●●··'],
+    rules: [
+      rule('A', '●·', '·●'), rule('B', '·●', '●·'), rule('C', '●○·', '·●○'),
+      rule('D', '·○●', '○●·'), rule('E', '●/·', '·/●'), rule('F', '·/○', '○/·'),
+    ],
+  },
+  {
+    id: 'ferry', chapter: 'planes', title: 'Ferry', par: 13,
+    note: 'Same rules, scattered start. Two of the first moves already lose.',
+    start: ['●○··', '·●··', '··○·'], goal: ['○··○', '····', '●··●'],
+    rules: [
+      rule('A', '●·', '·●'), rule('B', '·●', '●·'), rule('C', '●○·', '·●○'),
+      rule('D', '·○●', '○●·'), rule('E', '●/·', '·/●'), rule('F', '·/○', '○/·'),
+    ],
+  },
+  {
     id: 'four-seals', chapter: 'seals', title: 'Four Seals', par: 6,
     note: 'Most orders of these four rules lead nowhere. Find out what each one writes before you trust it.',
     start: ['●○●○●○'], goal: ['○○○·○·'],

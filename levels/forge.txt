@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/forge.txt
 
-Level 12/13: The Forge  [Seals]
+Level 15/16: The Forge  [Seals]
 Moves 0 · par 9
 
 Six become one. The seals hide the recipe.
@@ -27,7 +27,36 @@ On paper, commit to a move with the rule first, then read its seal:
   A  https://ryanwlow.github.io/glyphwork/levels/forge/A.txt
   B  https://ryanwlow.github.io/glyphwork/levels/forge/B.txt
   D  https://ryanwlow.github.io/glyphwork/levels/forge/D.txt
+If you can fetch only this page, the seals are also at its foot.
 
 Check a code: https://ryanwlow.github.io/glyphwork/?replay=<code>, or node play.mjs "replay <code>"
 Next level: https://ryanwlow.github.io/glyphwork/levels/half-turn.txt
 All levels: https://ryanwlow.github.io/glyphwork/levels/index.txt
+
+------------------------------------------------------------
+SPOILERS BELOW: the sealed rules, for readers who can fetch only
+this page. Stop here until you have committed to a sealed move,
+then read only that rule.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+  seal A:  A  ●● → ○·
+  seal B:  B  ○/○ → ·/◆
+  seal D:  D  ◆○ → ·★

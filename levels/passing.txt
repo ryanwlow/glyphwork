@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/passing.txt
 
-Level 2/13: Passing  [Lines]
+Level 2/16: Passing  [Lines]
 Moves 0 · par 5
 
 Each rule only matches exactly what it shows. Neither glyph can pass the other except where C allows it.

@@ -21,13 +21,16 @@ Planes: Rules with height. Some moves cannot be taken back.
    8  Rain         par  6
    9  Turn         par  9
   10  Garden       par 15
+  11  Ballast      par 12
+  12  Crossing     par 12
+  13  Ferry        par 13
 
 Seals: You can see what a sealed rule looks for, not what it writes. Use it once to open it.
-  11  Four Seals   par  6
-  12  The Forge    par  9
+  14  Four Seals   par  6
+  15  The Forge    par  9
 
 Coda: One rule, nine glyphs.
-  13  Half Turn    par 12
+  16  Half Turn    par 12
 
 Pages:
    1  https://ryanwlow.github.io/glyphwork/levels/drift.txt
@@ -40,6 +43,9 @@ Pages:
    8  https://ryanwlow.github.io/glyphwork/levels/rain.txt
    9  https://ryanwlow.github.io/glyphwork/levels/turn.txt
   10  https://ryanwlow.github.io/glyphwork/levels/garden.txt
-  11  https://ryanwlow.github.io/glyphwork/levels/four-seals.txt
-  12  https://ryanwlow.github.io/glyphwork/levels/forge.txt
-  13  https://ryanwlow.github.io/glyphwork/levels/half-turn.txt
+  11  https://ryanwlow.github.io/glyphwork/levels/ballast.txt
+  12  https://ryanwlow.github.io/glyphwork/levels/crossing.txt
+  13  https://ryanwlow.github.io/glyphwork/levels/ferry.txt
+  14  https://ryanwlow.github.io/glyphwork/levels/four-seals.txt
+  15  https://ryanwlow.github.io/glyphwork/levels/forge.txt
+  16  https://ryanwlow.github.io/glyphwork/levels/half-turn.txt

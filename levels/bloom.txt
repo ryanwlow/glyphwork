@@ -1,6 +1,6 @@
 Glyphwork, plain-text edition · https://ryanwlow.github.io/glyphwork/levels/bloom.txt
 
-Level 3/13: Bloom  [Lines]
+Level 3/16: Bloom  [Lines]
 Moves 0 · par 6
 
 Rules can create and destroy. Grow first, then carve.
